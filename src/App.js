@@ -45,7 +45,7 @@ function App() {
             <ReactToPrint
               trigger={() => (
                 <button
-                  className=" bg-blue-500 ml-5 text-white 
+                  className=" bg-blue-500 ml-5q text-white 
             font-bold py-2 px-8 rounded shadow border-2 border-blue-500 
             hover:bg-transparent hover:text-blue-500 transition-all 
             duration-300"
